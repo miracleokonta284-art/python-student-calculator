@@ -47,6 +47,26 @@ This project demonstrates:
 - Automated testing
 - GitHub repository management
 
+Graphical User Interface (GUI)
+
+The project includes a graphical calculator interface built with Python's Tkinter library.
+
+GUI Features
+
+- Interactive calculator buttons
+- Display screen
+- Basic arithmetic operations
+- Clear button
+- Error handling
+
+Running the GUI
+
+On a computer with Python and Tkinter installed, run:
+
+python -m src.gui
+
+Note: The GUI is designed for desktop environments and cannot run directly in GitHub's browser interface.
+
 
 Author
 
