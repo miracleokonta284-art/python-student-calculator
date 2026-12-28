@@ -27,6 +27,27 @@ Project Status
 
 Beginner learning project. Future improvements may include a calculation history, repeated calculations, and a graphical interface.
 
+Testing
+
+The project includes basic automated tests using Python's built-in "unittest" framework.
+
+To run the tests locally:
+
+python -m unittest test_calculator.py
+
+Learning Objectives
+
+This project demonstrates:
+
+- Python variables and data types
+- Conditional statements
+- Loops
+- Exception handling
+- Lists
+- Automated testing
+- GitHub repository management
+
+
 Author
 
 Miracle Okonta
