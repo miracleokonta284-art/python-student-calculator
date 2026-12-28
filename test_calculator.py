@@ -24,3 +24,14 @@ class TestCalculator(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+    def test_addition_with_negative_numbers(self):
+        self.assertEqual(add(-5, 3), -2)
+
+    def test_decimal_multiplication(self):
+        self.assertEqual(multiply(2.5, 4), 10.0)
+
+    def test_subtracting_negative_numbers(self):
+        self.assertEqual(subtract(5, -3), 8)
+
+    def test_division_with_negative_numbers(self):
+        self.assertEqual(divide(-10, 2), -5)
