@@ -3,14 +3,20 @@ print("=== PYTHON STUDENT CALCULATOR ===")
 history = []
 
 while True:
-    num1 = float(input("Enter first number: "))
-    num2 = float(input("Enter second number: "))
+    try:
+        num1 = float(input("Enter first number: "))
+        num2 = float(input("Enter second number: "))
+
+    except ValueError:
+        print("Please enter valid numbers!")
+        continue
 
     print("\n1. Addition")
     print("2. Subtraction")
     print("3. Multiplication")
     print("4. Division")
-    print("5. Exit")
+    print("5. View History")
+    print("6. Exit")
 
     choice = input("Choose an operation: ")
 
@@ -35,6 +41,12 @@ while True:
         operation = "/"
 
     elif choice == "5":
+        print("\nCalculation History:")
+        for item in history:
+            print(item)
+        continue
+
+    elif choice == "6":
         break
 
     else:
@@ -46,10 +58,5 @@ while True:
     history.append(
         f"{num1} {operation} {num2} = {result}"
     )
-
-    print("\nCalculation History:")
-
-    for item in history:
-        print(item)
 
 print("Calculator closed.")
